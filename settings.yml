@@ -3,9 +3,8 @@ use_default_settings:
     keep_only:
       - bing
       - yandex
-      - qwant
+      - duckduckgo
       - yahoo
-      - mojeek
 
 engines:
   - name: bing
