@@ -4,10 +4,9 @@ use_default_settings:
       - bing
       - yandex
       - yahoo
-      # 如果后续换了更干净的住宅 IP 想重新测试，删掉下面对应行开头的 # 即可
-      # - duckduckgo
-      # - brave
-      # - google
+      - duckduckgo
+      - brave
+      - google
 
 engines:
   - name: bing
