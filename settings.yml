@@ -1,9 +1,12 @@
 use_default_settings:
   engines:
     keep_only:
+      - bing
       - yandex
-      - duckduckgo
       - yahoo
+      - duckduckgo
+      - brave
+      - google
 
 engines:
   - name: bing
@@ -24,6 +27,10 @@ search:
   formats:
     - html
     - json
+  suspended_times:
+    SearxEngineAccessDenied: 10
+    SearxEngineCaptcha: 10
+    SearxEngineTooManyRequests: 10
 
 server:
   limiter: false
