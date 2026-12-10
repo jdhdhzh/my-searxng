@@ -1,0 +1,18 @@
+use_default_settings:
+  engines:
+    keep_only:
+      - google
+      - bing
+      - duckduckgo
+
+search:
+  safe_search: 0
+  autocomplete: "google"
+  default_lang: "zh-CN"
+  formats:
+    - html
+    - json
+
+server:
+  limiter: false
+  image_proxy: true
