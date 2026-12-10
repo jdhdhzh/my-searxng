@@ -1,7 +1,6 @@
 use_default_settings:
   engines:
     keep_only:
-      - bing
       - yandex
       - yahoo
       - duckduckgo
