@@ -1,5 +1,6 @@
 #!/bin/sh
-export SEARXNG_BIND_ADDRESS="127.0.0.1:8080"
+export GRANIAN_HOST="127.0.0.1"
+export GRANIAN_PORT="8080"
 export SEARXNG_SETTINGS_PATH="/etc/searxng/settings.yml"
 
 HASH=$(caddy hash-password --plaintext "$AUTH_PASS")
