@@ -1,16 +1,23 @@
 use_default_settings:
   engines:
     keep_only:
-      - google
       - bing
       - duckduckgo
-      - brave
       - yandex
-      - startpage
+      - qwant
+      - brave
+
+engines:
+  - name: bing
+    disabled: false
+  - name: yandex
+    disabled: false
+  - name: qwant
+    disabled: false
 
 search:
   safe_search: 0
-  autocomplete: "google"
+  autocomplete: "duckduckgo"
   default_lang: "all"
   formats:
     - html
