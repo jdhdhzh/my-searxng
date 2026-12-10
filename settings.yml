@@ -2,9 +2,10 @@ use_default_settings:
   engines:
     keep_only:
       - bing
-      - duckduckgo
       - yandex
-      - brave
+      - qwant
+      - yahoo
+      - mojeek
 
 engines:
   - name: bing
@@ -13,10 +14,14 @@ engines:
     disabled: false
   - name: qwant
     disabled: false
+  - name: yahoo
+    disabled: false
+  - name: mojeek
+    disabled: false
 
 search:
   safe_search: 0
-  autocomplete: "duckduckgo"
+  autocomplete: "bing"
   default_lang: "all"
   formats:
     - html
