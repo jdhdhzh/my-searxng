@@ -16,10 +16,10 @@ search:
     - html
     - json
 
-outgoing:
-  request_timeout: 6.0
-  max_request_timeout: 12.0
-
 server:
   limiter: false
   image_proxy: true
+
+outgoing:
+  request_timeout: 6.0
+  max_request_timeout: 12.0
