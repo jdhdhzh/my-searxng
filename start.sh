@@ -1,7 +1,19 @@
 #!/bin/sh
 export GRANIAN_HOST="127.0.0.1"
 export GRANIAN_PORT="8080"
-export SEARXNG_SETTINGS_PATH="/etc/searxng/settings.yml"
+
+cp /etc/searxng/settings.yml /tmp/settings.yml
+
+if [ -n "$OUTGOING_PROXY" ]; then
+  echo "" >> /tmp/settings.yml
+  cat << EOF >> /tmp/settings.yml
+  proxies:
+    all://:
+      - ${OUTGOING_PROXY}
+EOF
+fi
+
+export SEARXNG_SETTINGS_PATH="/tmp/settings.yml"
 
 HASH=$(caddy hash-password --plaintext "$AUTH_PASS")
 
