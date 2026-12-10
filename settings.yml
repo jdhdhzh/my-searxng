@@ -8,8 +8,6 @@ use_default_settings:
       - google
 
 engines:
-  - name: bing
-    disabled: false
   - name: yandex
     disabled: false
   - name: yahoo
@@ -17,8 +15,8 @@ engines:
 
 search:
   safe_search: 0
-  autocomplete: "bing"
-  default_lang: "all"
+  autocomplete: "yandex"
+  default_lang: "auto"
   formats:
     - html
     - json
