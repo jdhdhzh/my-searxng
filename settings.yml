@@ -4,8 +4,6 @@ use_default_settings:
       - yandex
       - yahoo
       - duckduckgo
-      - brave
-      - google
 
 engines:
   - name: yandex
