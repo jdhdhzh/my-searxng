@@ -6,10 +6,15 @@ use_default_settings:
       - duckduckgo
 
 engines:
-  - name: yandex
-    disabled: false
+  - name: duckduckgo
+    weight: 1.5
   - name: yahoo
     disabled: false
+    weight: 1.2
+  - name: yandex
+    disabled: false
+    weight: 0.7
+
 
 search:
   safe_search: 0
